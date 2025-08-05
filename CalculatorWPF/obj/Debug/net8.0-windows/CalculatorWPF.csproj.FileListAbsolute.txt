@@ -1,0 +1,41 @@
+C:\Users\takke\source\repos\CalculatorWPF\CalculatorWPF\bin\Debug\net8.0-windows\CalculatorWPF.exe
+C:\Users\takke\source\repos\CalculatorWPF\CalculatorWPF\bin\Debug\net8.0-windows\CalculatorWPF.deps.json
+C:\Users\takke\source\repos\CalculatorWPF\CalculatorWPF\bin\Debug\net8.0-windows\CalculatorWPF.runtimeconfig.json
+C:\Users\takke\source\repos\CalculatorWPF\CalculatorWPF\bin\Debug\net8.0-windows\CalculatorWPF.dll
+C:\Users\takke\source\repos\CalculatorWPF\CalculatorWPF\bin\Debug\net8.0-windows\CalculatorWPF.pdb
+C:\Users\takke\source\repos\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\takke\source\repos\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\takke\source\repos\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\CalculatorWPF_MarkupCompile.cache
+C:\Users\takke\source\repos\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\CalculatorWPF_MarkupCompile.lref
+C:\Users\takke\source\repos\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\takke\source\repos\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\CalculatorWPF.g.resources
+C:\Users\takke\source\repos\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\CalculatorWPF.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\takke\source\repos\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\CalculatorWPF.AssemblyInfoInputs.cache
+C:\Users\takke\source\repos\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\CalculatorWPF.AssemblyInfo.cs
+C:\Users\takke\source\repos\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\CalculatorWPF.csproj.CoreCompileInputs.cache
+C:\Users\takke\source\repos\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\CalculatorWPF.dll
+C:\Users\takke\source\repos\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\refint\CalculatorWPF.dll
+C:\Users\takke\source\repos\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\CalculatorWPF.pdb
+C:\Users\takke\source\repos\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\CalculatorWPF.genruntimeconfig.cache
+C:\Users\takke\source\repos\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\ref\CalculatorWPF.dll
+C:\Users\takke\OneDrive\Рабочий стол\Gitlab\CalculatorWPF\CalculatorWPF\bin\Debug\net8.0-windows\CalculatorWPF.exe
+C:\Users\takke\OneDrive\Рабочий стол\Gitlab\CalculatorWPF\CalculatorWPF\bin\Debug\net8.0-windows\CalculatorWPF.deps.json
+C:\Users\takke\OneDrive\Рабочий стол\Gitlab\CalculatorWPF\CalculatorWPF\bin\Debug\net8.0-windows\CalculatorWPF.runtimeconfig.json
+C:\Users\takke\OneDrive\Рабочий стол\Gitlab\CalculatorWPF\CalculatorWPF\bin\Debug\net8.0-windows\CalculatorWPF.dll
+C:\Users\takke\OneDrive\Рабочий стол\Gitlab\CalculatorWPF\CalculatorWPF\bin\Debug\net8.0-windows\CalculatorWPF.pdb
+C:\Users\takke\OneDrive\Рабочий стол\Gitlab\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\takke\OneDrive\Рабочий стол\Gitlab\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\takke\OneDrive\Рабочий стол\Gitlab\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\CalculatorWPF_MarkupCompile.cache
+C:\Users\takke\OneDrive\Рабочий стол\Gitlab\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\CalculatorWPF_MarkupCompile.lref
+C:\Users\takke\OneDrive\Рабочий стол\Gitlab\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\takke\OneDrive\Рабочий стол\Gitlab\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\CalculatorWPF.g.resources
+C:\Users\takke\OneDrive\Рабочий стол\Gitlab\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\CalculatorWPF.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\takke\OneDrive\Рабочий стол\Gitlab\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\CalculatorWPF.AssemblyInfoInputs.cache
+C:\Users\takke\OneDrive\Рабочий стол\Gitlab\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\CalculatorWPF.AssemblyInfo.cs
+C:\Users\takke\OneDrive\Рабочий стол\Gitlab\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\CalculatorWPF.csproj.CoreCompileInputs.cache
+C:\Users\takke\OneDrive\Рабочий стол\Gitlab\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\CalculatorWPF.sourcelink.json
+C:\Users\takke\OneDrive\Рабочий стол\Gitlab\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\CalculatorWPF.dll
+C:\Users\takke\OneDrive\Рабочий стол\Gitlab\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\refint\CalculatorWPF.dll
+C:\Users\takke\OneDrive\Рабочий стол\Gitlab\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\CalculatorWPF.pdb
+C:\Users\takke\OneDrive\Рабочий стол\Gitlab\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\CalculatorWPF.genruntimeconfig.cache
+C:\Users\takke\OneDrive\Рабочий стол\Gitlab\CalculatorWPF\CalculatorWPF\obj\Debug\net8.0-windows\ref\CalculatorWPF.dll
